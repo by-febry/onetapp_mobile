@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701275246549",
+    "project_id": "onetapp-mobile",
+    "storage_bucket": "onetapp-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701275246549:android:7f4e93174df4a6a295f75c",
+        "android_client_info": {
+          "package_name": "com.onetapp.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCe6nTLx06mhzOyVQtE3QLX-aiU3ryoss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
